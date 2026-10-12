@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AbstractShapeLab", "AbstractShapeLab\AbstractShapeLab.csproj", "{1B1DBAB3-46AF-4D3E-80D2-700A2A0F5DC6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1B1DBAB3-46AF-4D3E-80D2-700A2A0F5DC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B1DBAB3-46AF-4D3E-80D2-700A2A0F5DC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B1DBAB3-46AF-4D3E-80D2-700A2A0F5DC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B1DBAB3-46AF-4D3E-80D2-700A2A0F5DC6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A6FA785-4A31-43E8-A156-BF6DEB7FFA50}
+	EndGlobalSection
+EndGlobal
